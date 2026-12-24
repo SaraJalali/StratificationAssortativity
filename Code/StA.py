@@ -78,8 +78,8 @@ def stratificationAssortativity(G, class_num=4):
         u = nodes[i]
         c1 = class_dic[u]
         for j in range(i, len(nodes)):
-            c2 = class_dic[v]
             v = nodes[j]
+            c2 = class_dic[v]
             ww_[(u,v)] = (node_scores[u]*node_scores[v])/ sum2
             if c1 == c2:
                 class_scores[c1][0] += ww_[(u, v)]
